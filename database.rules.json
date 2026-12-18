@@ -1,0 +1,8 @@
+{
+  "rules": {
+    "destinations": {
+      ".read": true,
+      ".write": false
+    }
+  }
+}

@@ -1,0 +1,35 @@
+
+{
+  "destinations": {
+    "destination1": {
+      "name": "Bali",
+      "country": "Indonesia",
+      "category": "Tropical",
+      "description": "Discover beautiful beaches, tropical forests and peaceful island escapes.",
+      "image": "https://images.unsplash.com/photo-1537996194471-e657df975ab4",
+      "price": "$1,200",
+      "duration": "7 DAYS",
+      "featured": true
+    },
+    "destination2": {
+      "name": "Santorini",
+      "country": "Greece",
+      "category": "Coastal",
+      "description": "Explore white architecture, blue rooftops and stunning ocean views.",
+      "image": "https://images.unsplash.com/photo-1533105079780-92b9be482077",
+      "price": "$1,500",
+      "duration": "5 DAYS",
+      "featured": true
+    },
+    "destination3": {
+      "name": "Kyoto",
+      "country": "Japan",
+      "category": "Culture",
+      "description": "Experience traditional streets, temples and beautiful Japanese gardens.",
+      "image": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e",
+      "price": "$1,800",
+      "duration": "8 DAYS",
+      "featured": false
+    }
+  }
+}

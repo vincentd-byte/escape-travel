@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f5f2ec">
+  <meta name="description" content="Discover remarkable places and plan your next escape.">
+  <title>ESCAPE — Find Your Somewhere</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="script.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="Escape home"><span class="brand-mark">E</span><span>ESCAPE<span class="brand-period">.</span></span></a>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#discover">Discover</a>
+      <a href="#about">Our idea</a>
+    </nav>
+    <a class="header-cta" href="#discover">Find your somewhere <span aria-hidden="true">↗</span></a>
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false">☰</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="eyebrow-line"></span> A WORLD OF POSSIBILITIES</p>
+        <h1>Find your<br><em>somewhere.</em></h1>
+        <p class="hero-description">A little inspiration for the places that stay with you. Explore destinations, discover new perspectives, and find the escape you didn’t know you needed.</p>
+        <a class="primary-button" href="#discover">Explore destinations <span aria-hidden="true">↘</span></a>
+        <div class="hero-note"><span class="note-dot"></span> Curated places. Endless possibilities.</div>
+      </div>
+      <div class="hero-visual">
+        <div class="hero-image-wrap">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?auto=format&fit=crop&w=1400&q=85" alt="White buildings overlooking the bright blue Mediterranean Sea">
+          <div class="image-caption"><span>THE WORLD IS WAITING</span><span>01 / 04</span></div>
+        </div>
+        <div class="floating-stamp"><span>GO</span><span>BEYOND</span><span>ORDINARY</span><b>✳</b></div>
+        <div class="vertical-label">COLLECT MOMENTS, NOT MILES</div>
+      </div>
+    </section>
+
+    <section class="ticker" aria-label="Travel inspiration">
+      <div class="ticker-track"><span>TAKE THE SCENIC ROUTE</span><b>✳</b><span>STAY CURIOUS</span><b>✳</b><span>FIND YOUR SOMEWHERE</span><b>✳</b><span>TAKE THE SCENIC ROUTE</span><b>✳</b><span>STAY CURIOUS</span><b>✳</b></div>
+    </section>
+
+    <section class="discover section-shell" id="discover">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow"><span class="eyebrow-line"></span> THE DESTINATION EDIT</p>
+          <h2>Somewhere<br><em>worth going.</em></h2>
+        </div>
+        <p class="section-intro">From slow mornings by the sea to cities that never stop surprising you, your next favourite place is waiting to be found.</p>
+      </div>
+      <div class="discovery-tools">
+        <div class="filter-list" id="filterList" aria-label="Filter destinations"></div>
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search a place..." autocomplete="off"></label>
+      </div>
+      <div class="results-line">
+        <p id="resultCount">Discovering places...</p>
+        <p class="results-caption">A COLLECTION OF PLACES TO INSPIRE YOU</p>
+      </div>
+      <div class="destination-grid" id="destinationGrid" aria-live="polite">
+        <div class="loading-card"><span class="loader"></span><p>Finding somewhere special...</p></div>
+        <div class="loading-card"><span class="loader"></span><p>Gathering inspiration...</p></div>
+        <div class="loading-card"><span class="loader"></span><p>Almost there...</p></div>
+      </div>
+      <div class="empty-state" id="emptyState" hidden>
+        <span class="empty-icon">✳</span><h3>No places found just yet.</h3>
+        <p>Try another search or choose a different category.</p>
+        <button class="text-button" id="resetFilters" type="button">Clear filters <span>↗</span></button>
+      </div>
+      <div class="database-status" id="databaseStatus" role="status"></div>
+    </section>
+
+    <section class="quote-band" id="about">
+      <div class="quote-symbol">“</div>
+      <p>We travel not to escape life,<br>but for life not to escape us.</p>
+      <span>MAKE ROOM FOR THE UNEXPECTED</span>
+    </section>
+    <section class="closing section-shell">
+      <div><p class="eyebrow"><span class="eyebrow-line"></span> YOUR NEXT CHAPTER STARTS HERE</p><h2>The best stories<br>begin <em>somewhere.</em></h2></div>
+      <a class="round-link" href="#discover" aria-label="Back to destinations">↑</a>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#"><span class="brand-mark">E</span><span>ESCAPE<span class="brand-period">.</span></span></a>
+    <p>Find your somewhere. Make it unforgettable.</p>
+    <span>© <span id="currentYear"></span> ESCAPE STUDIO</span>
+  </footer>
+  <dialog class="destination-dialog" id="destinationDialog">
+    <button class="dialog-close" id="dialogClose" type="button" aria-label="Close details">×</button>
+    <div id="dialogContent"></div>
+  </dialog>
+</body>
+</html>
